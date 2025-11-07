@@ -1,0 +1,33 @@
+# ---- Core backend ----
+Flask>=3.0,<3.2
+Flask-Login>=0.6.3,<0.7
+Flask-Migrate>=4.0,<5.0
+Flask-Cors>=4.0,<5.0
+SQLAlchemy>=2.0,<2.1
+alembic>=1.13,<1.14
+python-dotenv>=1.0,<2.0
+
+# ---- Email ----
+Flask-Mail>=0.10.0,<0.11
+
+# ---- Data / Reports ----
+pandas>=2.2,<2.3
+openpyxl>=3.1,<3.2
+fpdf2>=2.7,<3.0
+
+# ---- Résumé parsing ----
+spacy>=3.7,<3.8
+pdfplumber>=0.11,<0.12
+python-docx>=1.1,<1.2
+
+# ---- ML (CPU friendly) ----
+scikit-learn>=1.4,<1.6
+joblib>=1.3,<2.0
+
+# ---- Frontend (Streamlit) ----
+streamlit>=1.35,<1.42
+requests>=2.31,<3.0
+plotly>=5.18,<6.0
+
+# ---- Utilities ----
+tqdm>=4.66,<5.0
